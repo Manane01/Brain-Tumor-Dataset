@@ -1,0 +1,13 @@
+# Environnement virtuel
+tumor_env/
+
+# Checkpoints Jupyter
+.ipynb_checkpoints/
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+*.pyo
+
+# Données lourdes
+Dataset_Brain_Tumor/
